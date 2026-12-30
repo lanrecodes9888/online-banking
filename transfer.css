@@ -1,0 +1,220 @@
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  position: relative;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color:rgb(222, 217, 217);
+  overflow-x: hidden;
+  overflow-y: auto;
+  
+  
+}
+
+header {
+  background-color: blue;
+  color: white;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+  font-size: 28px;
+  padding-top: 30px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 25px;
+  font-weight: bold;
+
+  color: rgb(202, 199, 199);
+}
+
+.send {
+  padding-left: 40px;
+  cursor: pointer;
+  
+}
+
+
+.his {
+  padding-right: 40px;
+  cursor: pointer;
+  
+}
+
+.size-6 {
+  width: 40px;
+  position: absolute;
+
+  top: 25px;
+  left: 15px;
+
+  cursor: pointer;
+}
+
+main {
+  min-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+form input {
+  display: block;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 360px;
+  height: 30px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 18px;
+}
+
+.enter-acc {
+  margin-top: 30px;
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+.enter-pin {
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+.phone-num {
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+.pay {
+  margin-top: 20px;
+  font-size: 18px;
+  margin-left: 8px;
+  color: rgb(98, 97, 97);
+}
+
+.add {
+  margin-top: 20px;
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+textarea {
+  display: block;
+  width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px;
+  height: 80px;
+  resize: vertical;
+  padding: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.proceed-btn {
+  margin-top: 65px;
+  width: 360px;
+  height: 60px;
+  margin-left: 20px;
+  margin-right: auto;
+  border-radius: 40px;
+
+  background-color: gray;
+  border: none;
+  color: white;
+
+  
+}
+
+.popup {
+  background-color: white;
+
+  width: 280px;
+  top: 150px;
+  left: 50px;
+
+  padding: 10px;
+
+  position: absolute;
+  z-index: 1000;
+
+  border-radius: 20px;
+
+  
+}
+
+.sev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 22px;
+
+}
+
+.sms {
+  width: 250px;
+  text-align: center;
+  margin-left: 15px;
+  margin-top: -10px;
+  color: rgb(92, 90, 90);
+}
+
+.popup img {
+  margin-left: 90px;
+  width: 100px;
+  
+}
+
+.popup button {
+  padding: 15px 80px;
+  margin-left: 20px;
+  border-radius: 30px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (min-width: 401px) {
+  form input {
+    width: 90%;
+  }
+
+  textarea {
+    width: 90%;
+  }
+
+  .proceed-btn {
+    width: 90%;
+  }
+}
+
+
+
