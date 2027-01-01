@@ -66,7 +66,7 @@ img {
 
 .sp {
   position: absolute;
-  right: 20px;
+  right: 30px;
   top: 105px;
   font-size: 40px;
   cursor: pointer;
@@ -75,17 +75,20 @@ img {
 
 .balance {
   background-color: rgb(5, 5, 216);
-  width: 360px;
-  height: 100px;
+  width: 340px;
+  height: 90px;
   margin-left: 10px;
   border-radius: 8px;
+
+
+  position: relative;
 
 
 }
 
 .bln {
  position: absolute;
- top: 190px;
+ top: 10px;
  font-size: 22px;
  font-weight: bold;
  margin-left: 10px;
@@ -101,15 +104,14 @@ img {
 
 .acc-num {
  position: absolute;
- top: 230px;
- left: 20px;
+ top: 55px;
+ left: 5px;
  font-weight: bold;
 }
 
 .avbl {
  position: absolute;
- top: 0;
- margin-left: 230px;
+ margin-left: 220px;
  font-weight: bold;
 }
 
@@ -157,7 +159,7 @@ img {
 }
 
 main {
-  width: 380px;
+  width: 370px;
   position: absolute;
   top: 435px;
   border-radius:  15px;
@@ -205,12 +207,12 @@ main div {
 
 .bill {
   margin-bottom: 8px;
-  font-size: 18px;
+  font-size: 15px;
 }
 
 .amount {
   position: absolute;
-  right: 18px;
+  right: 15px;
   top: 10px;
   font-weight: bold;
   font-size: 18px;
@@ -218,22 +220,10 @@ main div {
 
 .date {
   color: rgb(155, 155, 155);
-  font-size: 15px;
+  font-size: 13px;
 }
 
 
-.popup {
-  position: fixed;
-  top: 250px;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: rgb(166, 166, 242);
-  color: white;
-  padding: 12px 20px;
-  border-radius: 10px;
-  z-index: 999;
-  display: none;
-}
 
 #nav {
   position: absolute;
