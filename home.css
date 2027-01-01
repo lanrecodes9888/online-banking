@@ -8,7 +8,7 @@ body {
   font-family: Arial, sans-serif;
   height: 100vh;
   position: relative;
-  max-width: 500px;
+  max-width: 380px;
   margin-left: auto;
   margin-right: auto;
   background-color:rgb(222, 217, 217);
@@ -28,8 +28,9 @@ header {
   height: 500px;
   color: white;
   position: relative;
-  width: 400px;
-
+  width: 380px;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 .dash {
@@ -74,7 +75,7 @@ img {
 
 .balance {
   background-color: rgb(5, 5, 216);
-  width: 380px;
+  width: 360px;
   height: 100px;
   margin-left: 10px;
   border-radius: 8px;
@@ -87,7 +88,7 @@ img {
  top: 190px;
  font-size: 22px;
  font-weight: bold;
- margin-left: 15px;
+ margin-left: 10px;
 }
 
 .money {
@@ -101,7 +102,7 @@ img {
 .acc-num {
  position: absolute;
  top: 230px;
- left: 30px;
+ left: 20px;
  font-weight: bold;
 }
 
@@ -115,7 +116,7 @@ img {
 
 .container {
   background-color: rgb(5, 5, 216);
-  width: 110px;
+  width: 100px;
   height: 110px;
   margin-top: 20px;
   margin-left: 15px;
@@ -147,7 +148,7 @@ img {
   gap: 2px;
   overflow-x: hidden;
   white-space: nowrap;
-  width: 400px;
+  width: 380px;
 
 }
 
@@ -157,12 +158,13 @@ img {
 
 main {
   width: 380px;
-  margin-left: 7px;
   position: absolute;
   top: 435px;
   border-radius:  15px;
   background-color: white;
   padding-bottom: 10px;
+  overflow-x: hidden;
+  overflow-y: auto;
   
 
 }
